@@ -9,3 +9,11 @@ Kleano — cleaning & hygiene products manufacturer in Lahore, Pakistan, establi
 ## About Kleano
 
 Kleano manufactures cleaning & hygiene products for homeowners, shops, retailers and distributors — available wholesale and retail.
+
+## Rinse Right!
+
+![Kleano Rinse Right infographic](infographic-rinse-right.jpg)
+
+Rinse Right! 4 steps for clean dishes with Kleano dishwashing liquid. Kleano Lahore cleaning products for homes and shops - wholesale and retail in Lahore, Pakistan.
+
+Tags: Kleano, cleaning products, Lahore
